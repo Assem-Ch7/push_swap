@@ -34,6 +34,8 @@ static int	count_total_numbers(int ac, char **av)
 	{
 		if (!is_flag(av[i]))
 		{
+			if (av[i][0] == '\0')
+				error_exit();
 			split = ft_split(av[i], ' ');
 			if (!split)
 				error_exit();
